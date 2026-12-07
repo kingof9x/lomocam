@@ -59,6 +59,7 @@ jobs:
           name: LomoCam-${{ github.run_number }}
           path: out/*.apk
           if-no-files-found: error
+          retention-days: 7
 
       # A GitHub Release gives a plain APK link you can open straight from the Pixel
       # (artifacts above are zipped and need a desktop browser).
